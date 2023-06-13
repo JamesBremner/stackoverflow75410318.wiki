@@ -1,4 +1,4 @@
-The input is a space delimited text files with lines beginning with 
+The input is a space delimited text file with lines beginning with 
  - 'm' containing matrix values
  - 's' containing sequences
 
